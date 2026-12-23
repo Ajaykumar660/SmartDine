@@ -1,0 +1,1 @@
+CREATE TABLE restaurant (id INTEGER PRIMARY KEY, revision INTEGER NOT NULL, document TEXT NOT NULL);
