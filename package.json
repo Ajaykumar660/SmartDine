@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node build.mjs && node test.mjs","start":"node build.mjs && node preview.mjs"},"name":"smartdine","version":"1.0.0","engines":{"node":">=24"}}

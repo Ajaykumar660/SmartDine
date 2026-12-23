@@ -1,0 +1,296 @@
+{
+  "config": {
+    "id": 1,
+    "name": "SmartDine",
+    "address": "Hyderabad, Telangana",
+    "cgst": 250,
+    "sgst": 250,
+    "accepting": true
+  },
+  "mode": "test",
+  "photos": [
+    "tikka",
+    "biryani",
+    "butter",
+    "dosa",
+    "chicken65",
+    "veg",
+    "palak",
+    "naan",
+    "jamun",
+    "lassi",
+    "soda",
+    "brownie"
+  ],
+  "zone": "Asia/Kolkata",
+  "dishes": [
+    {
+      "id": 1,
+      "name": "Paneer Tikka",
+      "category": "Starters",
+      "description": "Clay-oven paneer, peppers and mint chutney",
+      "photo": "tikka",
+      "veg": true,
+      "price": 24000,
+      "available": true,
+      "minutes": 15,
+      "badge": "Bestseller",
+      "allergens": "Milk",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "name": "Chicken Dum Biryani",
+      "category": "Biryani",
+      "description": "Saffron basmati, tender chicken and fresh mint",
+      "photo": "biryani",
+      "veg": false,
+      "price": 32000,
+      "available": true,
+      "minutes": 25,
+      "badge": "Chef\u2019s pick",
+      "allergens": "Milk",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "name": "Butter Chicken",
+      "category": "Main Course",
+      "description": "Tandoori chicken in a buttery tomato gravy",
+      "photo": "butter",
+      "veg": false,
+      "price": 29000,
+      "available": true,
+      "minutes": 20,
+      "badge": "",
+      "allergens": "Milk, cashews",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "name": "Masala Dosa",
+      "category": "South Indian",
+      "description": "Crisp rice cr\u00eape, spiced potatoes and sambar",
+      "photo": "dosa",
+      "veg": true,
+      "price": 15000,
+      "available": true,
+      "minutes": 12,
+      "badge": "",
+      "allergens": "Mustard",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "name": "Chicken 65",
+      "category": "Starters",
+      "description": "Crisp chicken bites, curry leaves and chilli",
+      "photo": "chicken65",
+      "veg": false,
+      "price": 22000,
+      "available": true,
+      "minutes": 15,
+      "badge": "Spicy",
+      "allergens": "Egg, wheat",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "name": "Veg Dum Biryani",
+      "category": "Biryani",
+      "description": "Garden vegetables, aromatic rice and raita",
+      "photo": "veg",
+      "veg": true,
+      "price": 25000,
+      "available": true,
+      "minutes": 20,
+      "badge": "",
+      "allergens": "Milk",
+      "archived": false
+    },
+    {
+      "id": 7,
+      "name": "Palak Paneer",
+      "category": "Main Course",
+      "description": "Paneer in a silky spinach and ginger curry",
+      "photo": "palak",
+      "veg": true,
+      "price": 23000,
+      "available": true,
+      "minutes": 18,
+      "badge": "",
+      "allergens": "Milk",
+      "archived": false
+    },
+    {
+      "id": 8,
+      "name": "Garlic Naan",
+      "category": "Breads",
+      "description": "Tandoor-baked flatbread with garlic butter",
+      "photo": "naan",
+      "veg": true,
+      "price": 7500,
+      "available": true,
+      "minutes": 8,
+      "badge": "",
+      "allergens": "Wheat, milk",
+      "archived": false
+    },
+    {
+      "id": 9,
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "description": "Warm dumplings in cardamom syrup",
+      "photo": "jamun",
+      "veg": true,
+      "price": 11000,
+      "available": true,
+      "minutes": 5,
+      "badge": "",
+      "allergens": "Milk, wheat, pistachios",
+      "archived": false
+    },
+    {
+      "id": 10,
+      "name": "Mango Lassi",
+      "category": "Drinks",
+      "description": "Alphonso mango, yoghurt and saffron",
+      "photo": "lassi",
+      "veg": true,
+      "price": 12000,
+      "available": true,
+      "minutes": 5,
+      "badge": "",
+      "allergens": "Milk, pistachios",
+      "archived": false
+    },
+    {
+      "id": 11,
+      "name": "Fresh Lime Soda",
+      "category": "Drinks",
+      "description": "Sparkling lime, crushed ice and fresh mint",
+      "photo": "soda",
+      "veg": true,
+      "price": 9000,
+      "available": true,
+      "minutes": 4,
+      "badge": "",
+      "allergens": "",
+      "archived": false
+    },
+    {
+      "id": 12,
+      "name": "Sizzling Brownie",
+      "category": "Desserts",
+      "description": "Dark chocolate brownie with vanilla ice cream",
+      "photo": "brownie",
+      "veg": false,
+      "price": 19000,
+      "available": true,
+      "minutes": 10,
+      "badge": "",
+      "allergens": "Egg, wheat, milk",
+      "archived": false
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "number": 1,
+      "seats": 4,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "seats": 4,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "seats": 6,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "seats": 2,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "seats": 4,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "seats": 4,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "seats": 6,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "seats": 2,
+      "state": "available",
+      "area": "Main hall"
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "seats": 4,
+      "state": "available",
+      "area": "Terrace"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "seats": 4,
+      "state": "available",
+      "area": "Terrace"
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "seats": 6,
+      "state": "available",
+      "area": "Terrace"
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "seats": 2,
+      "state": "available",
+      "area": "Terrace"
+    }
+  ],
+  "staff": [
+    {
+      "id": 1,
+      "username": "owner",
+      "role": "manager",
+      "first_name": "Owner",
+      "is_active": false
+    }
+  ],
+  "visits": [],
+  "sessions": {},
+  "requests": {},
+  "nextOrder": 1,
+  "nextPayment": 1
+}
