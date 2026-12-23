@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#064e3b" />
+    <link rel="manifest" href="/static/app.webmanifest" crossorigin="use-credentials" />
+    <link rel="apple-touch-icon" href="/static/icon-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <script type="module" src="/static/pwa.js"></script>
+    <title>SmartDine • Dine in</title>
+    <link rel="icon" href="/static/logo.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/payments.css" />
+    <script type="module" src="/static/app.js"></script>
+  </head>
+  <body>
+    <div id="connection" role="alert" hidden></div>
+    <div id="app">
+      <div class="loading"><img width="60" src="/static/logo.svg" alt="" />Opening SmartDine…</div>
+    </div>
+    <dialog aria-labelledby="modal-title" id="modal"></dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>
